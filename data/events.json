@@ -1,61 +1,99 @@
 {
     "upcoming":  [
                      {
-                         "film":  "The Contest",
-                         "slug":  "the-contest",
-                         "director":  "Bulat Mansurov",
-                         "year":  1964,
-                         "date":  "2026-11-22",
-                         "venue":  "All Is Joy",
-                         "city":  "Soho, London",
-                         "doors":  "16:00",
-                         "start":  "16:30",
-                         "ends":  "20:00",
-                         "ticketUrl":  "https://luma.com/iksy7uwu",
+                         "film":  "The Third Man",
+                         "slug":  "the-third-man",
+                         "director":  "Carol Reed",
+                         "year":  1949,
+                         "date":  "2026-12-09",
+                         "venue":  "Schikaneder Kino",
+                         "city":  "Vienna",
+                         "start":  "18:15",
+                         "ends":  "21:00",
+                         "ticketUrl":  "https://www.eventbrite.com/e/passenger-cinema-ofilm-route-presents-the-third-man-tickets-2005219465400",
                          "ticketLabel":  "Get tickets",
-                         "price":  "£25",
-                         "country":  "Turkmenistan",
-                         "language":  "Turkmen with English subtitles",
-                         "destinationCountry":  "Turkmenistan",
-                         "destination":  "Turkmenistan",
-                         "standfirst":  "A dutar against a Persian court musician, then Turkmen home cooking and a live dutar from Guncha Abla. A whole afternoon in Turkmenistan, in a Soho screening room.",
+                         "country":  "United Kingdom",
+                         "destinationCountry":  "Austria",
+                         "destination":  "Vienna",
+                         "standfirst":  "Our first event in Vienna. Carol Reed’s post-war thriller, screened in the city it was shot in, then a walk through the streets where it happens.",
                          "body":  [
-                                      "<em>The Contest</em>, known at home as <em>Şükür bagşy</em>, turns on a duel fought with music rather than weapons: a Turkmen bagşy and his dutar against a Persian court musician. Bulat Mansurov was in his twenties when he made it at Turkmenfilm, and it is still the film people name first when they talk about Turkmen cinema. The score is by Nury Halmämmedow, who was then a student at the Moscow Conservatory.",
-                                      "Turkmenistan is one of the least visited countries in the world, and its cinema is almost never shown in London. This is the kind of film we started Passenger Cinema for.",
-                                      "After the film, Guncha Abla, who is from Turkmenistan, cooks for us: homemade Turkmen dishes, traditional desserts and tea. Then she plays the dutar herself, the same instrument the film is built around, and the rest of the afternoon is for eating and talking.",
-                                      "Tickets are £25 and cover the film, the food and the music. Seating is unreserved."
+                                      "<em>The Third Man</em> is set in a Vienna still in pieces, divided between four occupying powers, and Carol Reed shot it on location in the city in 1948: the bombed streets, the Prater, the sewers. Holly Martins arrives to take a job from his old friend Harry Lime and finds he has just been buried. Anton Karas scored the whole thing on a zither, and the theme went on to sell millions of records.",
+                                      "We are screening it in Vienna itself, at Schikaneder Kino on Margaretenstraße. Afterwards, O’film Route take us out into the city on a walk they built around the film: the locations, and the stories behind them.",
+                                      "The walk is limited to 20 people, first come, first served, so book early if you want a place on it.",
+                                      "The same day, Central Film School is showing <em>The Third Man</em> in London. Two cities, one film, on one night."
                                   ],
                          "runningOrder":  [
                                               {
-                                                  "time":  "16:00",
-                                                  "what":  "Doors open. Seating is unreserved"
+                                                  "time":  "18:15",
+                                                  "what":  "Screening of The Third Man, introduced by Ekin Şahin"
                                               },
                                               {
-                                                  "time":  "16:30",
-                                                  "what":  "Screening of The Contest"
-                                              },
-                                              {
-                                                  "time":  "18:30",
-                                                  "what":  "Turkmen dishes, desserts and tea, cooked by Guncha Abla"
-                                              },
-                                              {
-                                                  "time":  "19:00",
-                                                  "what":  "Live dutar from Guncha Abla, and time to talk"
+                                                  "time":  "20:00",
+                                                  "what":  "Walk the film: through the Vienna streets where it was shot, with O’film Route"
                                               }
                                           ],
-                         "beyond":  "Turkmen home cooking and live dutar from Guncha Abla",
+                         "beyond":  "A guided walk through the Vienna of the film, with O’film Route",
                          "photos":  [ ],
                          "partners":  [
                                           {
-                                              "name":  "SteelRose Legal",
-                                              "role":  "Event sponsor",
-                                              "about":  "and its founder Zu Tohtayeva are sponsoring the afternoon."
+                                              "name":  "O’film Route",
+                                              "role":  "Event partner",
+                                              "about":  "built the walking route that follows the film through Vienna, and leads it on the night."
+                                          },
+                                          {
+                                              "name":  "Schikaneder Kino",
+                                              "role":  "Venue",
+                                              "about":  "is our home in Vienna for the night, on Margaretenstraße."
                                           }
                                       ],
-                         "poster":  "contest-poster.jpg"
+                         "poster":  "third-man-poster.jpg"
                      }
                  ],
     "past":  [
+                 {
+                     "film":  "The Contest",
+                     "slug":  "the-contest",
+                     "director":  "Bulat Mansurov",
+                     "year":  1964,
+                     "code":  "TM",
+                     "country":  "Turkmenistan",
+                     "language":  "Turkmen with English subtitles",
+                     "date":  "2026-11-22",
+                     "venue":  "All Is Joy",
+                     "city":  "Soho, London",
+                     "start":  "16:30",
+                     "soldOut":  false,
+                     "first":  false,
+                     "standfirst":  "A dutar against a Persian court musician, then Turkmen home cooking and a live dutar from Guncha Abla. A whole afternoon in Turkmenistan, in a Soho screening room.",
+                     "story":  [
+                                   "<em>The Contest</em>, known at home as <em>Şükür bagşy</em>, turns on a duel fought with music rather than weapons: a Turkmen bagşy and his dutar against a Persian court musician. Bulat Mansurov was in his twenties when he made it at Turkmenfilm, and it is still the film people name first when they talk about Turkmen cinema. The score is by Nury Halmämmedow, who was then a student at the Moscow Conservatory.",
+                                   "Turkmenistan is one of the least visited countries in the world, and its cinema is almost never shown in London. This was the kind of film we started Passenger Cinema for.",
+                                   "After the film, Guncha Abla, who is from Turkmenistan, cooked for the whole room: homemade Turkmen dishes, traditional desserts and tea. Then she picked up the dutar herself, the same instrument the film is built around, and played for us.",
+                                   "Thank you to Guncha Abla, to All Is Joy for the room, and to SteelRose Legal for making the afternoon possible."
+                               ],
+                     "beyond":  "Turkmen home cooking and live dutar from Guncha Abla",
+                     "photos":  [ ],
+                     "partners":  [
+                                      {
+                                          "name":  "SteelRose Legal",
+                                          "role":  "Event sponsor",
+                                          "about":  "and its founder Zu Tohtayeva sponsored the afternoon."
+                                      }
+                                  ],
+                     "credits":  [
+                                     {
+                                         "name":  "Guncha Abla",
+                                         "role":  "Turkmen cooking and live dutar",
+                                         "photo":  ""
+                                     },
+                                     {
+                                         "name":  "All Is Joy",
+                                         "role":  "Soho, venue",
+                                         "photo":  ""
+                                     }
+                                 ],
+                     "poster":  "contest-poster.jpg"
+                 },
                  {
                      "film":  "Once Upon a Time in Venezuela",
                      "slug":  "once-upon-a-time-in-venezuela",

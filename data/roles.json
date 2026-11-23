@@ -2,6 +2,7 @@
     "roles":  [
                   {
                       "id":  "social",
+                      "closed":  true,
                       "title":  "Social Media & Communications Manager",
                       "blurb":  "Shape how Passenger Cinema sounds and looks online: posts, stories, newsletters, and the voice that invites people in.",
                       "questions":  [
@@ -69,6 +70,7 @@
                   },
                   {
                       "id":  "videographer",
+                      "closed":  true,
                       "title":  "Videographer / Video Storyteller",
                       "blurb":  "Capture what actually happens in the room: the set-up, the strangers talking, the bit after the credits.",
                       "questions":  [
@@ -103,7 +105,6 @@
                   },
                   {
                       "id":  "general",
-                      "closed":  true,
                       "title":  "General volunteer, or something else",
                       "blurb":  "Front of house, set-up and pack-down, photography, illustration, translation, workshop help, or an idea we have not thought of.",
                       "questions":  [
