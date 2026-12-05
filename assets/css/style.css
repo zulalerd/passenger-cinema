@@ -589,10 +589,6 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
   object-fit: cover;
   background: var(--midnight-2);
 }
-/* a film poster standing in for photographs we do not have yet: it is portrait
-   in a landscape frame, so show the whole sheet instead of a band from
-   its middle, and let the dark ground sit either side of it */
-.card__fig img.is-poster { object-fit: contain; }
 
 /* the index number sits on the white margin, like a pencilled note */
 .card__no {

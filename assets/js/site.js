@@ -244,14 +244,11 @@
      CARDS
      ===================================================================== */
   function cardMarkup(ev, index) {
-    var cover = ev.photos && ev.photos.length ? ev.photos[0] : null;
     /* no photographs yet, so the poster stands in rather than the card sitting
-       empty. It is portrait inside a landscape frame, hence the class. */
-    var standIn = !cover && ev.poster;
-    if (standIn) cover = ev.poster;
+       empty. It is cropped to the frame like any other cover. */
+    var cover = (ev.photos && ev.photos.length ? ev.photos[0] : null) || ev.poster;
     var fig = cover
-      ? '<img class="' + (standIn ? "is-poster" : "") + '" src="' + imgPath(cover) +
-        '" alt="" loading="lazy" decoding="async">'
+      ? '<img src="' + imgPath(cover) + '" alt="" loading="lazy" decoding="async">'
       : '<span class="poster" aria-hidden="true">' +
           '<span class="poster__t">' + esc(ev.film) + "</span>" +
           '<span class="poster__n">' + esc(ev.country || "") + "</span>" +
