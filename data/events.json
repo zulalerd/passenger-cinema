@@ -1,55 +1,99 @@
 {
     "upcoming":  [
                      {
-                         "film":  "The Third Man",
-                         "slug":  "the-third-man",
-                         "director":  "Carol Reed",
-                         "year":  1949,
-                         "date":  "2026-12-09",
-                         "venue":  "Schikaneder Kino",
-                         "city":  "Vienna",
-                         "start":  "18:15",
-                         "ends":  "21:00",
-                         "ticketUrl":  "https://www.eventbrite.com/e/passenger-cinema-ofilm-route-presents-the-third-man-tickets-2005219465400",
+                         "film":  "Tokyo Godfathers",
+                         "slug":  "tokyo-godfathers",
+                         "director":  "Satoshi Kon",
+                         "year":  2003,
+                         "code":  "JP",
+                         "country":  "Japan",
+                         "date":  "2026-12-25",
+                         "venue":  "Poplar Union",
+                         "city":  "Poplar, London",
+                         "start":  "16:30",
+                         "ends":  "20:00",
+                         "ticketUrl":  "https://passenger-cinema.thecliq.app/passenger-cinema-christmas-day-special-screening-tokyo-godfathers",
                          "ticketLabel":  "Get tickets",
-                         "country":  "United Kingdom",
-                         "destinationCountry":  "Austria",
-                         "destination":  "Vienna",
-                         "standfirst":  "Our first event in Vienna. Carol Reed’s post-war thriller, screened in the city it was shot in, then a walk through the streets where it happens.",
+                         "price":  "£9, or £1 community ticket",
+                         "language":  "Japanese with English subtitles",
+                         "rating":  "12+",
+                         "destinationCountry":  "Japan",
+                         "destination":  "Tokyo",
+                         "standfirst":  "Christmas Day in a city that goes quiet. Satoshi Kon’s Tokyo Godfathers, and then a Christmas dinner that all of us make between us.",
                          "body":  [
-                                      "<em>The Third Man</em> is set in a Vienna still in pieces, divided between four occupying powers, and Carol Reed shot it on location in the city in 1948: the bombed streets, the Prater, the sewers. Holly Martins arrives to take a job from his old friend Harry Lime and finds he has just been buried. Anton Karas scored the whole thing on a zither, and the theme went on to sell millions of records.",
-                                      "We are screening it in Vienna itself, at Schikaneder Kino on Margaretenstraße. Afterwards, O’film Route take us out into the city on a walk they built around the film: the locations, and the stories behind them.",
-                                      "The walk is limited to 20 people, first come, first served, so book early if you want a place on it.",
-                                      "The same day, Central Film School is showing <em>The Third Man</em> in London. Two cities, one film, on one night."
+                                      "Christmas in London can be a strange time. The city goes quiet, the trains stop, and it can feel as though everyone else has somewhere to be. So this year we are making a room where we can spend it together.",
+                                      "<em>Tokyo Godfathers</em> is set on Christmas Eve in Tokyo. Gin, Hana and Miyuki, three people living on the street, find an abandoned baby in a rubbish heap and set out across the city to return her to her family. It is funny, and it is about the families people make out of whoever is standing next to them. Satoshi Kon made it at Madhouse in 2003, loosely out of the story John Ford had filmed in 1948 as <em>3 Godfathers</em>, and it won Best Animation Film at the Mainichi Film Awards. It is one of only four features Kon finished before he died in 2010.",
+                                      "Afterwards we eat, and the dinner is made by all of us. Bring something to share: a dish from where you are from, a family Christmas favourite, a homemade dessert, or something you picked up at the supermarket. Nothing needs to be fancy. Please bring a list of the ingredients with it, so we can look after everyone’s dietary requirements.",
+                                      "There is no regular public transport in London on Christmas Day, so we will set up a WhatsApp group for anyone who wants to coordinate and share a taxi with others travelling from nearby.",
+                                      "Tickets are £9, which goes towards the film licence and keeps the screenings running. If a paid ticket is not within your budget, there is a £1 community ticket instead. We would rather you were in the room."
                                   ],
-                         "runningOrder":  [
-                                              {
-                                                  "time":  "18:15",
-                                                  "what":  "Screening of The Third Man, introduced by Ekin Şahin"
-                                              },
-                                              {
-                                                  "time":  "20:00",
-                                                  "what":  "Walk the film: through the Vienna streets where it was shot, with O’film Route"
-                                              }
-                                          ],
-                         "beyond":  "A guided walk through the Vienna of the film, with O’film Route",
+                         "beyond":  "A Christmas dinner that everyone brings a dish to",
                          "photos":  [ ],
                          "partners":  [
                                           {
-                                              "name":  "O’film Route",
-                                              "role":  "Event partner",
-                                              "about":  "built the walking route that follows the film through Vienna, and leads it on the night."
-                                          },
-                                          {
-                                              "name":  "Schikaneder Kino",
+                                              "name":  "Poplar Union",
                                               "role":  "Venue",
-                                              "about":  "is our home in Vienna for the night, on Margaretenstraße."
+                                              "about":  "is our home for Christmas Day, on Cotall Street in east London."
                                           }
                                       ],
-                         "poster":  "third-man-poster.jpg"
+                         "poster":  "tokyo-godfathers-poster.jpg"
                      }
                  ],
     "past":  [
+                 {
+                     "film":  "The Third Man",
+                     "slug":  "the-third-man",
+                     "director":  "Carol Reed",
+                     "year":  1949,
+                     "code":  "GB",
+                     "country":  "United Kingdom",
+                     "date":  "2026-12-09",
+                     "venue":  "Schikaneder Kino",
+                     "city":  "Vienna",
+                     "start":  "18:15",
+                     "soldOut":  false,
+                     "first":  false,
+                     "standfirst":  "Our first event in Vienna. Carol Reed’s post-war thriller, screened in the city it was shot in, then a walk through the streets where it happens.",
+                     "story":  [
+                                   "<em>The Third Man</em> is set in a Vienna still in pieces, divided between four occupying powers, and Carol Reed shot it on location in the city in 1948: the bombed streets, the Prater, the sewers. Holly Martins arrives to take a job from his old friend Harry Lime and finds he has just been buried. Anton Karas scored the whole thing on a zither, and the theme went on to sell millions of records.",
+                                   "We screened it in Vienna itself, at Schikaneder Kino on Margaretenstraße, and Ekin Şahin introduced it. It was our first event in the city.",
+                                   "Afterwards O’film Route took us back out into the streets on a walk they built around the film: the locations, and the stories behind them.",
+                                   "The same day, Central Film School showed <em>The Third Man</em> in London. Two cities, one film, on one night."
+                               ],
+                     "beyond":  "A guided walk through the Vienna of the film, with O’film Route",
+                     "photos":  [ ],
+                     "partners":  [
+                                      {
+                                          "name":  "O’film Route",
+                                          "role":  "Event partner",
+                                          "about":  "built the walking route that follows the film through Vienna, and led it on the night."
+                                      },
+                                      {
+                                          "name":  "Schikaneder Kino",
+                                          "role":  "Venue",
+                                          "about":  "was our home in Vienna, on Margaretenstraße."
+                                      }
+                                  ],
+                     "credits":  [
+                                     {
+                                         "name":  "Schikaneder Kino",
+                                         "role":  "Vienna, venue",
+                                         "photo":  ""
+                                     },
+                                     {
+                                         "name":  "O’film Route",
+                                         "role":  "The walk through the film’s Vienna",
+                                         "photo":  ""
+                                     },
+                                     {
+                                         "name":  "Ekin Şahin",
+                                         "role":  "Introduced the film",
+                                         "photo":  ""
+                                     }
+                                 ],
+                     "poster":  "third-man-still.jpg",
+                     "confirm":  "Not shown on the site. The story is written from the plan we announced, put into the past tense, because no report has come back yet. Still to confirm: how many came, how the walk went, and whether the Central Film School screening in London went ahead. Photographs still to come. The card image is the closing shot of the film, standing in until there are photographs."
+                 },
                  {
                      "film":  "The Contest",
                      "slug":  "the-contest",
