@@ -1,45 +1,99 @@
 {
     "upcoming":  [
                      {
-                         "film":  "Tokyo Godfathers",
-                         "slug":  "tokyo-godfathers",
-                         "director":  "Satoshi Kon",
-                         "year":  2003,
-                         "code":  "JP",
-                         "country":  "Japan",
-                         "date":  "2026-12-25",
-                         "venue":  "Poplar Union",
-                         "city":  "Poplar, London",
-                         "start":  "16:30",
-                         "ends":  "20:00",
-                         "ticketUrl":  "https://passenger-cinema.thecliq.app/passenger-cinema-christmas-day-special-screening-tokyo-godfathers",
+                         "film":  "Malanka and Christmas",
+                         "slug":  "malanka-and-christmas",
+                         "director":  "Mykola Nosok",
+                         "year":  2024,
+                         "code":  "UA",
+                         "country":  "Ukraine",
+                         "date":  "2027-01-06",
+                         "venue":  "Plaza Camden",
+                         "city":  "Camden, London",
+                         "doors":  "18:30",
+                         "start":  "19:00",
+                         "ends":  "22:00",
+                         "ticketUrl":  "https://passenger-cinema.thecliq.app/malanka-and-christmas",
                          "ticketLabel":  "Get tickets",
-                         "price":  "£9, or £1 community ticket",
-                         "language":  "Japanese with English subtitles",
-                         "rating":  "12+",
-                         "destinationCountry":  "Japan",
-                         "destination":  "Tokyo",
-                         "standfirst":  "Christmas Day in a city that goes quiet. Satoshi Kon’s Tokyo Godfathers, and then a Christmas dinner that all of us make between us.",
+                         "price":  "£18",
+                         "language":  "Ukrainian with English subtitles",
+                         "destinationCountry":  "Ukraine",
+                         "destination":  "Bukovyna",
+                         "standfirst":  "Ukrainian midwinter, on film and then sung in the room. A documentary on the Malanka festival and on the first Christmas after liberation, and then live folk singing from Spivanka.",
                          "body":  [
-                                      "Christmas in London can be a strange time. The city goes quiet, the trains stop, and it can feel as though everyone else has somewhere to be. So this year we are making a room where we can spend it together.",
-                                      "<em>Tokyo Godfathers</em> is set on Christmas Eve in Tokyo. Gin, Hana and Miyuki, three people living on the street, find an abandoned baby in a rubbish heap and set out across the city to return her to her family. It is funny, and it is about the families people make out of whoever is standing next to them. Satoshi Kon made it at Madhouse in 2003, loosely out of the story John Ford had filmed in 1948 as <em>3 Godfathers</em>, and it won Best Animation Film at the Mainichi Film Awards. It is one of only four features Kon finished before he died in 2010.",
-                                      "Afterwards we eat, and the dinner is made by all of us. Bring something to share: a dish from where you are from, a family Christmas favourite, a homemade dessert, or something you picked up at the supermarket. Nothing needs to be fancy. Please bring a list of the ingredients with it, so we can look after everyone’s dietary requirements.",
-                                      "There is no regular public transport in London on Christmas Day, so we will set up a WhatsApp group for anyone who wants to coordinate and share a taxi with others travelling from nearby.",
-                                      "Tickets are £9, which goes towards the film licence and keeps the screenings running. If a paid ticket is not within your budget, there is a £1 community ticket instead. We would rather you were in the room."
+                                      "Next on the tour is Ukraine, for the midwinter celebrations that sit between the old year and the new. First the film, then live singing.",
+                                      "<em>Malanka and Christmas</em> (<em>Маланка та Різдво</em>) was made by Ukraïner and directed by Mykola Nosok. It follows Dmytro Mazuriak, a musician and sopilka player with the band Kazka, who spent fifteen years keeping Malanka alive in his home village of Ispas, in Bukovyna, coming back from Kyiv every year to organise it. The festival he ran at the start of 2022 was a month before the full-scale invasion. The film then goes east, to the first Christmas in the newly liberated parts of Slobozhanshchyna and Donechchyna, where young people came from across the country to perform the nativity plays through a winter of shelling.",
+                                      "Afterwards the Ukrainian singing community Spivanka will perform, introducing Ukrainian folk music and the way it runs through Malanka, by singing together.",
+                                      "Tickets are £18."
                                   ],
-                         "beyond":  "A Christmas dinner that everyone brings a dish to",
+                         "runningOrder":  [
+                                              { "time": "18:30", "what": "Doors" },
+                                              { "time": "19:00", "what": "Film starts" },
+                                              { "time": "21:00", "what": "Spivanka perform" }
+                                          ],
+                         "beyond":  "Live Ukrainian folk singing from Spivanka",
                          "photos":  [ ],
                          "partners":  [
                                           {
-                                              "name":  "Poplar Union",
+                                              "name":  "Spivanka",
+                                              "role":  "Event partner",
+                                              "about":  "is a Ukrainian singing community, and will perform after the film."
+                                          },
+                                          {
+                                              "name":  "Plaza Camden",
                                               "role":  "Venue",
-                                              "about":  "is our home for Christmas Day, on Cotall Street in east London."
+                                              "about":  "is our home for this one, on Parkway in Camden."
                                           }
                                       ],
-                         "poster":  "tokyo-godfathers-poster.jpg"
+                         "poster":  "malanka-poster.jpg"
                      }
                  ],
     "past":  [
+                 {
+                     "film":  "Tokyo Godfathers",
+                     "slug":  "tokyo-godfathers",
+                     "director":  "Satoshi Kon",
+                     "year":  2003,
+                     "code":  "JP",
+                     "country":  "Japan",
+                     "language":  "Japanese with English subtitles",
+                     "rating":  "12+",
+                     "date":  "2026-12-25",
+                     "venue":  "Poplar Union",
+                     "city":  "Poplar, London",
+                     "start":  "16:30",
+                     "soldOut":  false,
+                     "first":  false,
+                     "standfirst":  "Christmas Day in a city that goes quiet. Satoshi Kon’s Tokyo Godfathers, and then a Christmas dinner that all of us made between us.",
+                     "story":  [
+                                   "Christmas in London can be a strange time. The city goes quiet, the trains stop, and it can feel as though everyone else has somewhere to be. So this year we made a room where we could spend it together.",
+                                   "<em>Tokyo Godfathers</em> is set on Christmas Eve in Tokyo. Gin, Hana and Miyuki, three people living on the street, find an abandoned baby in a rubbish heap and set out across the city to return her to her family. It is funny, and it is about the families people make out of whoever is standing next to them. Satoshi Kon made it at Madhouse in 2003, loosely out of the story John Ford had filmed in 1948 as <em>3 Godfathers</em>, and it won Best Animation Film at the Mainichi Film Awards. It is one of only four features Kon finished before he died in 2010.",
+                                   "Afterwards we ate, and the dinner was made by all of us. We asked everyone to bring something to share: a dish from where they are from, a family Christmas favourite, a homemade dessert, or something picked up at the supermarket. Nothing needed to be fancy, and we asked for a list of the ingredients with each one so we could look after everyone’s dietary requirements.",
+                                   "There is no regular public transport in London on Christmas Day, so we set up a WhatsApp group for anyone who wanted to coordinate and share a taxi with others travelling from nearby.",
+                                   "Tickets were £9, towards the film licence, with a £1 community ticket for anyone a paid ticket was not within budget for. We would rather people were in the room."
+                               ],
+                     "beyond":  "A Christmas dinner that everyone brought a dish to",
+                     "photos":  [
+                                    "tokyo-godfathers-01.jpg",
+                                    "tokyo-godfathers-02.jpg",
+                                    "tokyo-godfathers-03.jpg",
+                                    "tokyo-godfathers-04.jpg",
+                                    "tokyo-godfathers-05.jpg",
+                                    "tokyo-godfathers-06.jpg",
+                                    "tokyo-godfathers-07.jpg",
+                                    "tokyo-godfathers-08.jpg"
+                                ],
+                     "partners":  [
+                                      {
+                                          "name":  "Poplar Union",
+                                          "role":  "Venue",
+                                          "about":  "was our home for Christmas Day, on Cotall Street in east London."
+                                      }
+                                  ],
+                     "credits":  [ ],
+                     "poster":  "tokyo-godfathers-poster.jpg",
+                     "confirm":  "Not shown on the site. The photographs confirm the room, the screening and the dinner round one long table. Still unconfirmed: how many people came, what was actually brought to the dinner, and whether the shared taxi group was used. Nineteen photographs and five short videos came through; eight are on the page and the rest were near duplicates of the same wide room shot."
+                 },
                  {
                      "film":  "The Third Man",
                      "slug":  "the-third-man",
